@@ -15,7 +15,7 @@
 **Technologies Used**:
 - Frontend: HTML5, CSS3, JavaScript
 - Backend: Node.js, Express.js
-- Database: MySQL/PostgreSQL
+- Database: Mariadb
 - Security: bcrypt, express-session/JWT
 
 ---
@@ -66,7 +66,7 @@ CREATE TABLE sessions (
        ↓
 [Authentication Middleware]
        ↓
-[Database Layer (MySQL)]
+[Database Layer (Mariadb)]
 ```
 
 ---
