@@ -4,7 +4,7 @@
 
 * Yug Bangoriya | AU2420014
 * Jawal Agrawal | AU2420150
-* Kamya Shah    | AU24....
+* Kamya Shah    | AU2400014
 
 ### 1. Project Overview
 
