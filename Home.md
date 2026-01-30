@@ -1,9 +1,9 @@
 # Welcome to the DBMS_TeamProject 
 # Login System Project Documentation
-# Team Members:
-## * Yug Bangoriya | AU2420014
-## * Jawal Agrawal | AU2420150
-## * Kamya Shah    | AU24....
+### Team Members:
+* Yug Bangoriya | AU2420014
+* Jawal Agrawal | AU2420150
+* Kamya Shah    | AU24....
 
 ### 1. Project Overview
 
