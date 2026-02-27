@@ -34,3 +34,13 @@ The project runs **fully locally** using IntelliJ. It is not deployed online.
 | IDE | IntelliJ (JetBrains) | Recommended for Java projects |
 
 ---
+
+## Quick Access
+
+[Database Design](https://github.com/Jawal23/CSE250_TeamProject-LoginPage/wiki/Database-Design)
+
+[Notes regarding project](https://github.com/Jawal23/CSE250_TeamProject-LoginPage/wiki/Notes-regarding-project)
+
+[Project Phases](https://github.com/Jawal23/CSE250_TeamProject-LoginPage/wiki/Project-Phases)
+
+---
