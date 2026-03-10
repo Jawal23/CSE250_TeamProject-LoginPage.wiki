@@ -16,12 +16,22 @@ Before modules existed in JavaScript, every file you loaded in a webpage shared 
 
 ## What are ES Modules?
 
-**ES Modules (ESM)** are the official, standard module system built into the JavaScript language itself. The "ES" stands for ECMAScript, which is the specification that defines JavaScript. They were introduced in ES2015 (also called ES6) and by 2020 had broad support across all modern browsers and Node.js.
+An **ES Module** is just a JavaScript file that can:
+- **Export** things it defines (functions, variables, classes) so other files can use them
+- **Import** things from other files
 
-> *"ES Modules was added to the JavaScript spec in 2015, and by 2020 had broad support in most web browsers and JavaScript runtimes."*
-> — [TypeScript Handbook, Modules](https://www.typescriptlang.org/docs/handbook/2/modules.html)
+That's the core idea. Each file is treated as its own isolated module with its own scope. Nothing leaks out unless you explicitly export it, and you can't use something from another file unless you explicitly import it.
 
-Before ES Modules, developers used workarounds like **CommonJS** (`require` / `module.exports`), which was invented for Node.js and never ran natively in a browser. ES Modules are different — they are part of the language standard, so browsers understand them directly without any extra tools.
+This is actually a much cleaner system than older approaches (we'll compare them shortly).
+
+### Quick Analogy
+
+Think of ES Modules like different departments in a company:
+- The **Accounts department** (one module) handles financial calculations
+- The **HR department** (another module) handles employee records
+- If Marketing needs salary data, they formally request it from Accounts — they don't just walk in and grab files
+
+ES Modules work the same way. Each module keeps its own data private by default, and only shares what it explicitly chooses to export.
 
 ---
 
