@@ -16,7 +16,6 @@
 | [API & Backend Routes](API-and-Backend) | Documents all 12 server routes that connect the frontend to the database — what each route does, what SQL it runs, and how the data flows. |
 | [SQL Queries Deep Dive](SQL-Queries) | A focused walkthrough of the most important and complex SQL queries in the system: multi-table JOINs, aggregations, and parameterized updates. |
 | [Security & RBAC Design](Security-and-RBAC) | Explains how Role-Based Access Control works end-to-end, how passwords are secured with bcrypt, and how the permission system is implemented. |
-| [Project Phases](Project-Phases) | A phase-by-phase record of what was planned and what was built, from the initial database design to the final messaging and password reset features. |
 | [System Limitations](System-Limitations) | Transparent documentation of the simplifications made for this academic project and what a full production system would include instead. |
 
 ---
