@@ -1,4 +1,4 @@
-# CSE250 — Admin Login System with RBAC · Project Wiki
+# CSE250 - Admin Login System with RBAC · Project Wiki
 
 > **Course:** CSE250 Database Management Systems | **Semester:** Winter 2026
 > **University:** Ahmedabad University (SEAS) | **Faculty:** Susanta Tewari
@@ -11,9 +11,9 @@
 | Section | Description |
 |---------|-------------|
 | [System Overview](System-Overview) | Introduces the project's purpose, goals, and technology stack. Explains what the system does, who uses it, and how the different parts fit together. |
-| [Database Architecture](Database-Architecture) | Covers the full schema design — how the 6 tables were designed, why they are structured the way they are, and what DBMS principles (normalization, constraints) were applied. |
+| [Database Architecture](Database-Architecture) | Covers the full schema design on how the 6 tables were designed, why they are structured the way they are, and what DBMS principles (normalization, constraints) were applied. |
 | [Entity Relationships](Entity-Relationships) | Explains how the 6 tables relate to each other using one-to-many and many-to-many relationships. Includes a Mermaid ER diagram and a flowchart showing the data dependency chain. |
-| [API & Backend Routes](API-and-Backend) | Documents all 12 server routes that connect the frontend to the database — what each route does, what SQL it runs, and how the data flows. |
+| [API & Backend Routes](API-and-Backend) | Documents all 12 server routes that connect the frontend to the database and what each route does, what SQL it runs, and how the data flows. |
 | [SQL Queries Deep Dive](SQL-Queries) | A focused walkthrough of the most important and complex SQL queries in the system: multi-table JOINs, aggregations, and parameterized updates. |
 | [Security & RBAC Design](Security-and-RBAC) | Explains how Role-Based Access Control works end-to-end, how passwords are secured with bcrypt, and how the permission system is implemented. |
 | [System Limitations](System-Limitations) | Transparent documentation of the simplifications made for this academic project and what a full production system would include instead. |
@@ -22,7 +22,7 @@
 
 ## What This Project Is
 
-We built an **Admin Login System with Role-Based Access Control (RBAC)** — a system where:
+We built an **Admin Login System with Role-Based Access Control (RBAC)** - a system where:
 
 1. Any person can **register** an account on the Register page
 2. They **log in** with a username and a securely hashed password
@@ -46,7 +46,7 @@ The database is the heart of the system. Every decision about what a user can or
 
 ---
 
-## Database at a Glance — 6 Tables
+## Database at a Glance - 6 Tables
 
 | Table | What It Stores | Role in the System |
 |-------|----------------|--------------------|
